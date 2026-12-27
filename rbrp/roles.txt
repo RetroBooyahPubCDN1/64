@@ -1,6 +1,3 @@
-b8 9 8 72 4800 rb_role_admin_v1.png ADMIN
-b16 9 8 72 4800 rb_role_mod_v1.png MOD
-b2 9 8 72 4800 rb_creator_v.png CREATOR
-b32 9 8 72 4800 rb_role_vip_v1.png VIP
-b64 9 8 72 4800 rb_role_og_v1.png OG
-b128 9 8 72 4800 rb_role_booster_v1.png BOOSTER
+b4 9 8 72 4800 rb_creator_v.png CREATOR
+b8 9 8 72 4800 rb_role_vip_v1.png VIP
+b2 9 8 72 4800 rb_role_og_v1.png OG
