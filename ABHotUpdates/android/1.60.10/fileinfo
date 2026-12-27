@@ -3,7 +3,7 @@ avatar/assetindexer,8/DinOIgg9lz07Rd+aRxwEkU4yw=,36537,0,ZUAoPB5KaTHwEZQlvglolIY
 config/clothesrecipes,oM07RtJ6odeQ6pbT3kEW1QrgnNg=,4409,0,258a9Viqwxbp9hBGudZiGCxLnT0=,827,True,0
 config/clothesrecipesbytes,gWgESnun1PhjGBYBVEbCUdqiw/c=,267454,0,250nUz+KoCj+Ni2yqt5yxJ8+nIY=,152041,True,0
 config/clothesslotoverlays,kk5z1QoPpDEc8zSHHy7mdh9wPrE=,1158838,0,k/1q/Al0lo514v+Phw2efXAUHtM=,229984,True,0
-config/itemhotfix,+hzCWDGPTNmvY8zOUsbix23wrKQ=,5973,0,EWW5+NBlDiMryoIAsWt7PDXXwqU=,4853,True,0
+config/itemhotfix,L2TrjJX5yJaSGSdezAUgD6u2Rao=,5701,0,6XETwaQ3CkvnY44FHVPnk/nKz8A=,4580,True,0
 config/resconf,eCv3TSTONlBAZiGKf179SuJIX8I=,1396001,0,cV6fevXtzhfQ7AX9CWBLV1BcY28=,194359,True,0
 localization/locabconf,ZASyVpjkcTad9q6unpPtZnfB1/E=,4829,0,gfX+guFZKSZ3I45hr97ZyaFn3GI=,998,True,0
 localization/lochotfix,DWU9DSPm8KIf6WO8Cdachv8rRsk=,94118,0,7nORrxTndVVjedFTojcJbHzpTBw=,33364,True,0
@@ -39,7 +39,7 @@ ui/activity/uiactivitystandard,P0+uynh6a9/b8+4Kf89mGFsxH+M=,3509298,0,AqXhIq+O6d
 ui/activity/superfighter/uisuperfighterboxpreviewitem,cNO0AiYClaTdFhboTHIrR44ylFM=,2232742,0,IC3S4ZmNAniaUKJIbPRJEWv/kpM=,455034,True,0
 ui/activity/superfighter/uisuperfightermain,Fe5IVQGP9OiLCEc27nFfByGtsb8=,11960158,0,ixxIxBf01+VbCnVsCUsMQZiRb48=,2872693,True,0
 ui/atlas/hotfix/ui_hotfix_icon_24,GB7NtfxZa7AdVEiHKnpflXpIt4k=,108514,0,n60xdL1U9uTtyQSwN9izZcxbl4M=,25783,True,0
-ui/atlas/hotfix/ui_hotfix_icon_25,jCfnYC/YcZAmm+/tC7yLALqgb7c=,568846,0,5SjjrVdTDdbGK+v+Onyj4676J/M=,90585,True,0
+ui/atlas/hotfix/ui_hotfix_icon_25,7vtvGIbL0QLMDOWL5YKhB9XXoTU=,568846,0,Hn8letZcsH61evhegn9erhekSx4=,92553,True,0
 ui/avatarawaken/uiawakenrefreshtaskconfirmwnd,ge0sSM2A7oXsjqFH6JZ5u70YeMs=,2275690,0,K+0z0qO4DK5jjm90yV0OHfVpK4U=,651510,True,0
 ui/elitepass/uielitepassmainwindow,YK1FRAYrzljb/0SYIjW0S9pJUu8=,5418262,0,e+sC1GFEYD0RAAnavmJ6Y7b1Heo=,1454282,True,0
 ui/preview/backpack/ob27/preview_backpack_boxer_lv3,p4OfaORd7iiRoghqCjrpcPt5dps=,992442,0,DfCQ+0pFtl2J9FrlXQrirpmlxow=,404473,True,0
@@ -47,7 +47,7 @@ ui/preview/vehicle/preview_vehicle_motobike_boxer,jTO1C10wCfaZucjgbG3/sPAAbyg=,7
 config/minimap,wgdmwP/4oFphz3VByKEJV+4HcM0=,3569,0,sTBeqvVplrQ59gKnmp1jMUi4r/o=,2380,True,0
 config/graphicqualityconfig,bmjawN/rNRmXIgeJuTRHmnc3q+8=,5441,0,d2Ss94mvlZ8jd4qxW9vR4MXyNTU=,1046,True,0
 config/collectionheadpic,xkZxhz1zSKL5KknniF+TcySq4QE=,43445,0,+ARH185hdc2X8mCSKp1FnmhPtpc=,42425,True,0
-config/clothes,A9IIxKUdJ6EE3+s+lPfYH75fluA=,614894,0,PY8NFhLlApMDL3SrQRSkC5EGbVQ=,614063,True,0
+config/clothes,JExRgF4CCqZPG6lYcCXjOteVR0g=,614902,0,AA/71rwIRqQYV62IiGZR2grKQ0I=,614073,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_0_slot,Uslj3TzTZM7fkY72caqtNYj+AYY=,50254,0,9qAvI1+wV8c+WY0VC1tyXXYcnkE=,40280,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_1_slot,W7VPE8Lt4LebIsD6VO0aDrGNfeU=,50270,0,3j/bTv4P7CZMT2j1sil8JodQ2LA=,40294,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_n_0_slot,sDgc2kXx6XKzotq6CAFyHfDFALE=,101835,0,iBW0h5vGqljihvgecUfzUeMmhd4=,81011,True,0
@@ -99,11 +99,11 @@ avatarassets/rb/male_top_rb_hiphop_n_0_slot,KR3IoKkh7gVRFpEsRrCtMbRDf80=,124321,
 avatarassets/rb/male_top_rb_hiphop_n_1_slot,fpgv/lfTwYtB4B5P0N3JprTu3/c=,124830,0,VIIb+SjCNAE6G+yJYtqjrue7Q7w=,93980,True,0
 avatarassets/rb/male_top_rb_hiphop_overlay,F50ARAVQM4K7pOOb8oHuKSrYuk0=,90676,0,eBRQ026GSSWwS4fx/EwfkHWxTu0=,79054,True,0
 avatarassets/rb/male_top_rb_hiphop_overlay_n,w4D9L9Zwlsoum88Q48YjX3fzjwE=,319258,0,md/8jWCOobcQxx9afNdWcXKe/d4=,282587,True,0
-avatarassets/rb/male_top_rb_hiphop_sign_slot,YXFGUprTbGy4UGjXydZxxYh9SsA=,29000,0,klzbeCJpILpbZ5vehJxsGwQgwAI=,20997,True,0
-avatarassets/rb/male_top_rb_hiphop_sign_n_slot,l/cP4ZMuh9Sad1zCZZLLxmmPqog=,28388,0,tnpQfwjv/i7yhs7c2kS4gFZvez0=,20597,True,0
+avatarassets/rb/male_top_rb_hiphop_sign_slot,o8HnYBOVbxbMi3h3JhlqgpiuVg4=,29192,0,p9oE6lecp/jATFofAQvgIFqgFUQ=,21138,True,0
+avatarassets/rb/male_top_rb_hiphop_sign_n_slot,9EPJLbOTLV9z7UfbW6c65jwJlYM=,28668,0,fzkerob9RidPEeNjMIvwKhgoZ/k=,20744,True,0
 avatarassets/rb/male_top_rb_hiphop_sign_overlay,YVaRPmgmjk6aDcaPyoIAepukDEw=,30115,0,8t8pY80l91O7Cs7uCWooMxzEGwo=,23972,True,0
 avatarassets/rb/male_top_rb_hiphop_sign_overlay_n,2b8dno3KJSsmIlOpNGWWeExCF7w=,51801,0,HhBnLQvQAPmbhi7MrgXhan4pcLo=,42290,True,0
-config/collectionemote,FWkNvGDgyoISR5kRnbLvdnCE3yw=,16461,0,NBEOxf5koTyxT50kKiD87mgpRKc=,15367,True,0
+config/collectionemote,nWZkRHZMGgyNY1qmI6fVObRLWvQ=,16437,0,E9w05dmprqTBO74CSPfw5XHMqg8=,15343,True,0
 avatarassets/rb/female_accessory_cos_rb_echo_0_slot,IxKmcJb1+6HmlvvNT46l0TSpcj0=,76926,0,7iz3IEzGA1ZFzuZGh2Hg+NCBfFE=,61429,True,0
 avatarassets/rb/female_accessory_cos_rb_echo_n_0_slot,V0jM0eCv5q5ItLsKhC1Qg/QnZ18=,132337,0,t0Xk6gmuWa0W85sIabx0O8cFyJE=,103579,True,0
 avatarassets/rb/female_top_cos_rb_echo_0_slot,zS7qFBRT6URmIrq6z32u0sQ7nDk=,102369,0,NVB5Bk8C0AaRo+c5Qd2IQt7uwWU=,85514,True,0
@@ -120,8 +120,8 @@ avatarassets/rb/female_bottom_cos_rb_echo_overlay,d3QuwcSvgw7xKJl45qfmHyulTD0=,2
 avatarassets/rb/female_bottom_cos_rb_echo_overlay_n,EQz0XwFYRXetqDwz1Dtt9P2xWnM=,581810,0,IZqn+l+XpAba3K6DeGzkTIERBEU=,500215,True,0
 avatarassets/rb/female_shoe_cos_rb_echo_overlay,+k7i62FcXt+za+fFUXbQu5GIhvk=,87127,0,VH5V0sFdgnIYH4G2i2OMnk+THsY=,75675,True,0
 avatarassets/rb/female_shoe_cos_rb_echo_overlay_n,N2VQxtegqdwJbcCa/g5tSw1d784=,167739,0,yzcXAqg8k2TG1bLIsUSEBhOdcQU=,144707,True,0
-ingame/animation/emotes/female_rb_echodance,4fRqnd7NA+E4yLMWyuT0xPe4EUM=,1033301,0,QDD7nRDiOAMFAqyCQ0BB+3y6DgM=,872210,True,0
-ingame/animation/emotes/male_rb_echodance,4dqWFDow9pj6IE2iFacgjjKXbfc=,1036700,0,F4pVRVCAFy0UNHZNJYLja9ibE34=,875559,True,0
-config/bundle,AAJWdAF63ZJpvRHKTGERECnhFH0=,221806,0,uCl83t828qRzCXUiXEdcwngz+UM=,220853,True,0
-ingame/animation/clothes/female_cos_rb_echo_idle,sW1EzqiktfaHPsydsgUvahqZ4HM=,171053,0,OPBLLTR5AKViiWJAnUqCG+Y62gc=,141433,True,0
-ingame/animation/clothes/female_cos_rb_echo_showpose,eC5eBTEIo6tbwOdn2haaAl+Fgpc=,1033357,0,w56zyXJtDdGa81FT8PewP1QeJn8=,872238,True,0
+ingame/animation/emotes/female_rb_echodance,h6hRSFfu62X5mC4wbQuBtl4chJA=,1105482,0,ufGvDg/6eMH7WWITc84bog++rEw=,943254,True,0
+ingame/animation/emotes/male_rb_echodance,ODUgFy5qDvcQe/hL51HoKwhd7Yw=,1107213,0,Qtj/phRjCVm7fyNxI9uq8xvFKMI=,945866,True,0
+config/bundle,0pXLyafwx0or8dmpy9AGUDCcMjo=,221774,0,XUDW0eZVUQd19ZUxeH2tucPdbh0=,220824,True,0
+ingame/animation/clothes/female_cos_rb_echo_idle,tJJVGQfoMI7KUX45DaMurxYY9cw=,256091,0,4Xbktlu2k8aQOxWMcCbO2zqZuBo=,222245,True,0
+ingame/animation/clothes/female_cos_rb_echo_showpose,pg6CcwhjdfuHWbR8b5hQCVNdfGA=,1102029,0,vswjjKKciYFUemBebgggSdoUxkY=,940022,True,0
