@@ -3,8 +3,8 @@ avatar/assetindexer,8/DinOIgg9lz07Rd+aRxwEkU4yw=,36537,0,ZUAoPB5KaTHwEZQlvglolIY
 config/clothesrecipes,oM07RtJ6odeQ6pbT3kEW1QrgnNg=,4409,0,258a9Viqwxbp9hBGudZiGCxLnT0=,827,True,0
 config/clothesrecipesbytes,T7z0TEVaOAm3PA3cQ1OesORnYtw=,270062,0,DB/YRKbgAbuxbg+Uxa/JTtrYGwg=,153600,True,0
 config/clothesslotoverlays,AeH89ilZTw+kmkpTYrLnHeAFTTk=,1185990,0,fH5xM6/GPcT/1E0T+0X90czabyc=,233491,True,0
-config/itemhotfix,m9JQN2+HwaBn23cV/KDrdSqQtBU=,8429,0,GaRq+gClAmgCCFPRttxZsC9CX8s=,7322,True,0
-config/resconf,8irb+N2Dw7oYPjIxHrSsmVYVj0U=,1400297,0,WAo1fmwXhNWCtGXNE/q3cmyLgqU=,194740,True,0
+config/itemhotfix,sd4+/6uDN4sCGNBTlbRanatr0OA=,10909,0,hO8Ffxepw8aR6lyOJnOsp5LqIW4=,9812,True,0
+config/resconf,jvFJptLImAumayTwN6n5vRWiYLM=,1401409,0,ocUMt99YolcfilDTM7qUf9z3gFM=,194822,True,0
 localization/locabconf,ZASyVpjkcTad9q6unpPtZnfB1/E=,4829,0,gfX+guFZKSZ3I45hr97ZyaFn3GI=,998,True,0
 localization/lochotfix,DWU9DSPm8KIf6WO8Cdachv8rRsk=,94118,0,7nORrxTndVVjedFTojcJbHzpTBw=,33364,True,0
 main/gameentry,nZVvFCYSm14IEw9aDb4FX6pXZNo=,8417,0,Qz+2MDyKux4d9nykHVK/KOMxt7o=,2504,True,0
@@ -39,7 +39,7 @@ ui/activity/uiactivitystandard,P0+uynh6a9/b8+4Kf89mGFsxH+M=,3509298,0,AqXhIq+O6d
 ui/activity/superfighter/uisuperfighterboxpreviewitem,cNO0AiYClaTdFhboTHIrR44ylFM=,2232742,0,IC3S4ZmNAniaUKJIbPRJEWv/kpM=,455034,True,0
 ui/activity/superfighter/uisuperfightermain,Fe5IVQGP9OiLCEc27nFfByGtsb8=,11960158,0,ixxIxBf01+VbCnVsCUsMQZiRb48=,2872693,True,0
 ui/atlas/hotfix/ui_hotfix_icon_24,GB7NtfxZa7AdVEiHKnpflXpIt4k=,108514,0,n60xdL1U9uTtyQSwN9izZcxbl4M=,25783,True,0
-ui/atlas/hotfix/ui_hotfix_icon_25,7wjozwkafysUJD4zprHaX/MDv/4=,1095894,0,lYduxN4GFV/JQrGg914QuU4TR4Q=,169014,True,0
+ui/atlas/hotfix/ui_hotfix_icon_25,mpGF1cU5J3ENKKYMC5xd3O2ccTs=,2146878,0,C7NmehsvL2nWTgrCzgOmMuI9x4s=,237540,True,0
 ui/avatarawaken/uiawakenrefreshtaskconfirmwnd,ge0sSM2A7oXsjqFH6JZ5u70YeMs=,2275690,0,K+0z0qO4DK5jjm90yV0OHfVpK4U=,651510,True,0
 ui/elitepass/uielitepassmainwindow,YK1FRAYrzljb/0SYIjW0S9pJUu8=,5418262,0,e+sC1GFEYD0RAAnavmJ6Y7b1Heo=,1454282,True,0
 ui/preview/backpack/ob27/preview_backpack_boxer_lv3,p4OfaORd7iiRoghqCjrpcPt5dps=,992442,0,DfCQ+0pFtl2J9FrlXQrirpmlxow=,404473,True,0
@@ -47,7 +47,7 @@ ui/preview/vehicle/preview_vehicle_motobike_boxer,jTO1C10wCfaZucjgbG3/sPAAbyg=,7
 config/minimap,wgdmwP/4oFphz3VByKEJV+4HcM0=,3569,0,sTBeqvVplrQ59gKnmp1jMUi4r/o=,2380,True,0
 config/graphicqualityconfig,bmjawN/rNRmXIgeJuTRHmnc3q+8=,5441,0,d2Ss94mvlZ8jd4qxW9vR4MXyNTU=,1046,True,0
 config/collectionheadpic,xkZxhz1zSKL5KknniF+TcySq4QE=,43445,0,+ARH185hdc2X8mCSKp1FnmhPtpc=,42425,True,0
-config/clothes,O5KdNvM7CQkSaZ/WQYNHtlmwzqY=,621286,0,3AmWIpusmdmz7Xhd8HeUdFV3JSQ=,620452,True,0
+config/clothes,GRcBdZ+e+CC4c5YeJl4IMhwA9rI=,623638,0,ceVeDNSoi65Os79ns32L9gVyXzk=,622800,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_0_slot,Uslj3TzTZM7fkY72caqtNYj+AYY=,50254,0,9qAvI1+wV8c+WY0VC1tyXXYcnkE=,40280,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_1_slot,W7VPE8Lt4LebIsD6VO0aDrGNfeU=,50270,0,3j/bTv4P7CZMT2j1sil8JodQ2LA=,40294,True,0
 avatarassets/rb/male_bottom_cos_retrobooyah_og_n_0_slot,sDgc2kXx6XKzotq6CAFyHfDFALE=,101835,0,iBW0h5vGqljihvgecUfzUeMmhd4=,81011,True,0
@@ -122,7 +122,7 @@ avatarassets/rb/female_shoe_cos_rb_echo_overlay,+k7i62FcXt+za+fFUXbQu5GIhvk=,871
 avatarassets/rb/female_shoe_cos_rb_echo_overlay_n,N2VQxtegqdwJbcCa/g5tSw1d784=,167739,0,yzcXAqg8k2TG1bLIsUSEBhOdcQU=,144707,True,0
 ingame/animation/emotes/female_rb_echodance,+Uh34c7iw5vRCIFlqPg4qTGB0X8=,1105622,0,1ksN8PilTYXMbUK+lx8NtGi5Yao=,943346,True,0
 ingame/animation/emotes/male_rb_echodance,smWItNE76QvxANI8j6+4VpfeipU=,1107292,0,MheNRZUPbiLzyuaZ2grR8MWBpUU=,945831,True,0
-config/bundle,woY0uUwIKg4WOrsNNh0tVFmL6ws=,222606,0,8v8QF2X5b3T+eWGdvx+fUMSPROQ=,221652,True,0
+config/bundle,pFkUmTy/RRaIQPxTmXFbhois2KQ=,223406,0,pKhFPi7Q3D/UHNEyigKUUDRh9y0=,222451,True,0
 ingame/animation/clothes/female_cos_rb_echo_idle,tJJVGQfoMI7KUX45DaMurxYY9cw=,256091,0,4Xbktlu2k8aQOxWMcCbO2zqZuBo=,222245,True,0
 ingame/animation/clothes/female_cos_rb_echo_showpose,pg6CcwhjdfuHWbR8b5hQCVNdfGA=,1102029,0,vswjjKKciYFUemBebgggSdoUxkY=,940022,True,0
 ingame/animation/emotes/female_rb_sixseven,2lzgmupEVvrsu5cgDoxgIn9z80U=,3835200,0,du30/3mYlacQ/l++O1StlbWlgRk=,3392525,True,0
